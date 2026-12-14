@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "field": "mechanical",
+  "release": "field-studies-v1",
+  "projects": [
+    {
+      "repository": "tyre-mechanics",
+      "id": "ME-01",
+      "commit": "50a812aa5dfb9e4be707c1e97b99d98262c7936f",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/tyre-mechanics/pull/1"
+      ],
+      "studies": [
+        "ME-01"
+      ],
+      "artifacts": {
+        "studies/ME-01/README.md": "3033d03bdca7bbf7930f2d410785de9a773cb3a06b18329c56a80a278b04f9ee",
+        "studies/ME-01/protocol.json": "0d99247f8b8625c2df57e0da596574f86f2a14f6c18da17aeff0249ea5ee59b2",
+        "studies/ME-01/reference/README.md": "1a67e3e8760b2453f3f2dd41779c31c8fbdc67d40dd1548c7bfe58e6c170305f",
+        "studies/ME-01/reference/TUMFTM-LICENSE.txt": "f592bcbf313b53be94ca4bf4f38befd63fb5af2b9ec604c2855be11eefacffe1",
+        "studies/ME-01/reference/fixtures.json": "935806e6ca9c1b66cf56b6fa3678f986cc7271898be449b8bc058d14888e19fa",
+        "studies/ME-01/reference/protocol.json": "d09f6e23374d375a5b8e0f0836c1d8a716cefad795c215388a22d11c8fbcb9d9",
+        "studies/ME-01/reference/result.json": "26fe148a8daa417a363903b51a13d5f77db7b9537f3344edca15770dc683538d",
+        "studies/ME-01/reference/run.py": "5ce35976d3bffc55ddc9d27ccd77de1f0342d682dac516fe84c18c5b614158b6",
+        "studies/ME-01/result.json": "81fef3a1cd7765e3ae64d3c821e13640028b81925f7b9446032f03746f2cd1dc",
+        "studies/ME-01/run.py": "6d75d8abc7aebdbffc5f6535fce393140a1dd45656ce2555e56bbcc171d33607"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-01/reference/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/ME-01/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "suspension-dynamics",
+      "id": "ME-02",
+      "commit": "19c0d6da7839dd9fc0e5771ae09bf36d10578430",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/suspension-dynamics/pull/1"
+      ],
+      "studies": [
+        "ME-02"
+      ],
+      "artifacts": {
+        "studies/ME-02/ME-01.json": "399f577c4bbb4a64a5a90114636c2373a0462d6dc92fc9883e637606ac6c3815",
+        "studies/ME-02/README.md": "891e3e6e443b62f3df74a00fdfa36539e6eaed7c33e835e413cec67826bbe522",
+        "studies/ME-02/followup/README.md": "c890c3ed9dfd6caa467679d6f2203127629dd5f99a9b9cd116c0671991b967eb",
+        "studies/ME-02/followup/protocol.json": "c8527b5df8becc60fd6c720b61c39866f18ad204ad31eed7319cd356b4404a20",
+        "studies/ME-02/followup/result.json": "be6a9050bce9504374ea65fced86b44f1e43661ff84779d96bc33472f38108d6",
+        "studies/ME-02/followup/run.py": "669fd921ef6f77740c0e4a2de0ff256c72b8d79eb4eef58d94a170929878864b",
+        "studies/ME-02/protocol.json": "b5ad4694b80787161c749591bb462019aaf43980e437e29ef11186bea36bec56",
+        "studies/ME-02/result.json": "80dafe9de7fb279e23c4eae4ea52ebcf2dc9ce65bc84d336c49089564c25898f",
+        "studies/ME-02/run.py": "65986ee3252a6143c008a1cc05f960e6263118c7a0d36200adc80f5bd2cc9585"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-02/followup/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/ME-02/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "aero-chassis",
+      "id": "ME-03",
+      "commit": "a4f310202b10759f7e0fc255e585374393ca1d3c",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/aero-chassis/pull/1"
+      ],
+      "studies": [
+        "ME-03"
+      ],
+      "artifacts": {
+        "studies/ME-03/README.md": "19f7430c77477b6ce826302f43310f83cf3dfc27d77726b14def6c082f7bb4a3",
+        "studies/ME-03/protocol.json": "9d110377f7cc90b9c68a124a13954dd4337124b8516e5929433dabfdf27b2ce4",
+        "studies/ME-03/result.json": "fb565c10538eceaf3954c682284e757ddc2739a5edba2f8ed638c8faea1df4e5",
+        "studies/ME-03/run.py": "e5e2228ab2339074b4bdc2826aa77e31b927ee8452a1d68e12959db83aa48d2d"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-03/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "vehicle-thermal-systems",
+      "id": "ME-04",
+      "commit": "f2ec3bb776c7f7e508fce8e2e742621dee86c1e0",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/vehicle-thermal-systems/pull/1"
+      ],
+      "studies": [
+        "ME-04"
+      ],
+      "artifacts": {
+        "studies/ME-04/README.md": "068496a06da4dd7e2772bc2ab0a5107a5b678fef58e08e967a6470726da7a26e",
+        "studies/ME-04/protocol.json": "9b500be46836b1160427a054052dce1a958f4f4a666c18104eff1220204f6ae2",
+        "studies/ME-04/result.json": "cf68bb7fbfc982b9371b0f46f44e975e66ab85fb3f30cb376e9bec6512466d57",
+        "studies/ME-04/run.py": "b7743c658ed4348604b8646aa87d362b5d032a3fe9128bffc2c17253280df454"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-04/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "lightweight-structures",
+      "id": "ME-05",
+      "commit": "9998c57a152df667d08a83523405eb78f0a73a0e",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/lightweight-structures/pull/1"
+      ],
+      "studies": [
+        "ME-05"
+      ],
+      "artifacts": {
+        "studies/ME-05/ME-02.json": "7bc1b372f71fbd0f37e52e7d94f76082b5f7946e3419db35d3011e0793550465",
+        "studies/ME-05/README.md": "c3166845b258c6dd3ee48caacfc27af83e98d1816ea6ed29c7e3086e6d8bd118",
+        "studies/ME-05/protocol.json": "3b29a7df634d49de664a05f4a7c9aa084e7e4eab2977cb269431130a26e0f920",
+        "studies/ME-05/result.json": "1499db52ebc0c2c8b2811c53c582f3086078f15d1a2491a616bf7933dec8be3b",
+        "studies/ME-05/run.py": "b6b3f52242778ac20225caa923fbd88c700d7a901295b4334773b464c1d9a9f9"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-05/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "regenerative-braking",
+      "id": "ME-06",
+      "commit": "762662ba4a4917617d4047c58c343a89f6b8f302",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/regenerative-braking/pull/1"
+      ],
+      "studies": [
+        "ME-06"
+      ],
+      "artifacts": {
+        "studies/ME-06/ME-02.json": "7bc1b372f71fbd0f37e52e7d94f76082b5f7946e3419db35d3011e0793550465",
+        "studies/ME-06/README.md": "e7e196d4cd0ebba8736cf9eba9886911a552c76cc885bd87bb84579f8c0ef079",
+        "studies/ME-06/protocol.json": "9bba6b0e508553e093c7c1c4193c2785c6a4a05e7338319bd2eee59f0227d5a2",
+        "studies/ME-06/result.json": "9cb4ce6b5e9fb4691cfdde1730729bb9d0885fcc902f23016aa8db0510563d42",
+        "studies/ME-06/run.py": "35b9afcd15c5e8473d118a5890c6bffa62f8df34f146ab964e5d59da81c1132c"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-06/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "rotating-machinery",
+      "id": "ME-07",
+      "commit": "5e72de5cdf178d2fb563bdbb6b3a75e5c8d7ec78",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/rotating-machinery/pull/1"
+      ],
+      "studies": [
+        "ME-07"
+      ],
+      "artifacts": {
+        "studies/ME-07/README.md": "55378cc136bad36394c90730b4759fc20b1482abef8ff21226ac3ebcca7e3580",
+        "studies/ME-07/protocol.json": "03d4f52624663ff13f31ed49155c7574d0f15bd6c19bd7cc26dab51503854883",
+        "studies/ME-07/result.json": "75e985de21e34f5b07e33bc6663350af504b46a3a7a86dcfeeca16d1f78c778f",
+        "studies/ME-07/run.py": "9a9dbf1c959383e3a01e72ac2b931c10a3f48ae971b08e3c39412339deefba6e"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-07/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "hybrid-powertrains",
+      "id": "ME-08",
+      "commit": "5f9f14a37180b069bf7a3f8d7de3173c178b8f14",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/hybrid-powertrains/pull/1"
+      ],
+      "studies": [
+        "ME-08"
+      ],
+      "artifacts": {
+        "studies/ME-08/README.md": "898e6012af42e5b733802fc5429db94efebd305bc0df9cbe7b2ef56c77f1cf7d",
+        "studies/ME-08/cycles/README.md": "dfd78ae430aec34aa9567070cb3d2afb2ac37711135151b8b970951dc17afb00",
+        "studies/ME-08/cycles/hwycol.txt": "c88a1c65c53526a8ae67f08e41a6b616d615047c220b68246de6351a036dad2f",
+        "studies/ME-08/cycles/protocol.json": "01a6c080f4a4da4930c859d5b4bfd17de1d17a12c97afaf138844b50630d13f3",
+        "studies/ME-08/cycles/result.json": "df50852bec630a1f850784175a2a2b6f1e5e5bcb37215e07753ceb34f540ad49",
+        "studies/ME-08/cycles/run.py": "8e5c22795c2db8de94dc9893b7365d54421ecfe357aed57735063ee54f4874e9",
+        "studies/ME-08/cycles/uddscol.txt": "4f2971fecc96cbcc840b77c42370c7fb4099d0d5e2902235b920d6cbfdc86f86",
+        "studies/ME-08/protocol.json": "bba89208529b5740e71af8eca160fbd5443193e1879ec6b84aa77cc0f7e44004",
+        "studies/ME-08/result.json": "79bac824088c8e2c72c45213fc8bafa6402df150d20b530ab63a779666be6b58",
+        "studies/ME-08/run.py": "b1b05850196b9533d2f3487e0c465eaefcfe577ecbc556c2ddf1cfc6249dc638"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-08/cycles/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/ME-08/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "crashworthiness",
+      "id": "ME-09",
+      "commit": "52cca2745717f13322464f9978bdfde0e57daf96",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/crashworthiness/pull/1"
+      ],
+      "studies": [
+        "ME-09"
+      ],
+      "artifacts": {
+        "studies/ME-09/README.md": "1dd78097701b37bb1f3ecf58e8c2e8f9f653f9f04a1db303a4bc3d06c45e56a2",
+        "studies/ME-09/protocol.json": "3d44df5c5699312dc65a1e3f2a9227d70fe2c7e5457241adf3bcb67ff100f0a6",
+        "studies/ME-09/result.json": "26973e71ecad7f775611857ce3ea32c9a73afc502076e85c61cbeb9e1176b25c",
+        "studies/ME-09/run.py": "aa422a815a18a0342e45a8b971fc30892e6d00f50a2789368debaf8114102861"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-09/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "combustion-thermodynamics",
+      "id": "ME-10",
+      "commit": "7a0a03211f978028e095eadc2f41c4e43b2765d1",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/combustion-thermodynamics/pull/1"
+      ],
+      "studies": [
+        "ME-10"
+      ],
+      "artifacts": {
+        "studies/ME-10/README.md": "a721c237880ffd393c17fc6ae4277ba6115a818e2a5726a28909ab7d001ba42a",
+        "studies/ME-10/protocol.json": "6b40d301a356412156e08f948a8be0f300c755de0c129b7554fe0da0b02c39ce",
+        "studies/ME-10/result.json": "23fbd88e04cceef07c649226674cb25330f9e829fee4b6dbe783bca408dd1bf0",
+        "studies/ME-10/run.py": "12f11641e9eb74196bf735b63512b8f05868a8815d9f8b9831a5e8f8f4af3e74"
+      },
+      "checks": [
+        {
+          "script": "studies/ME-10/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "script": "evaluation/transfer.py",
+      "args": [],
+      "artifacts": {
+        "evaluation/transfer.py": "be7c159f5efa2caa644e7b01c57eaf7b0697bbd38b919a0d082eba2dd4550a2e"
+      }
+    },
+    {
+      "script": "evaluation/run.py",
+      "args": [
+        "--verify"
+      ],
+      "artifacts": {
+        "evaluation/run.py": "56e769a3ad213434af68a016953050b9e34e12771831d0216fe742fd26ea4d52",
+        "evaluation/protocol.json": "255a3f53f6e8da9cc786c929159c7c24a557b11915bdda17a6d9dbfab6748a5b",
+        "evaluation/result.json": "9a3d2b23bc460fb6cf9c73ae0f67f37dfc70ccd3986b233b67319eb8a30360d7"
+      }
+    }
+  ]
+}

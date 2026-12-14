@@ -1,0 +1,89 @@
+{
+  "id": "independent-checks/1",
+  "question": "Do gains from broader search survive independently computed conditions, and how much additional work was required?",
+  "exposure": "This evaluator was written after the ME-02 and ME-04 outcomes. It uses additional constructed challenges and fixed decisions. This is exploratory replication.",
+  "inputs": {
+    "suspension-dynamics/studies/ME-02/followup/result.json": "be6a9050bce9504374ea65fced86b44f1e43661ff84779d96bc33472f38108d6",
+    "vehicle-thermal-systems/studies/ME-04/result.json": "cf68bb7fbfc982b9371b0f46f44e975e66ab85fb3f30cb376e9bec6512466d57"
+  },
+  "suspension": {
+    "mass_kg": [
+      298,
+      363
+    ],
+    "tyre_N_m": [
+      172000,
+      228000
+    ],
+    "Hz_mm": [
+      [
+        1.25,
+        15
+      ],
+      [
+        1.45,
+        15
+      ],
+      [
+        1.75,
+        14
+      ],
+      [
+        4.3,
+        8
+      ],
+      [
+        9.9,
+        4
+      ],
+      [
+        11.1,
+        4
+      ]
+    ],
+    "mu": [
+      0.85,
+      1.05
+    ],
+    "arms": [
+      "benchmark",
+      "sparse_nominal",
+      "dense_nominal",
+      "sparse_ensemble",
+      "dense_ensemble"
+    ],
+    "gate": "Rank first by count of contact or travel failures, then lower worst original score. Use atan tyre response and inertial force equilibrium, check 120 against 480 phase samples. Count one training expense per candidate, load case and tyre evaluation."
+  },
+  "cooling": {
+    "inlet_C": [
+      27,
+      30,
+      33
+    ],
+    "W": [
+      [
+        330,
+        715,
+        925,
+        415
+      ],
+      [
+        810,
+        675,
+        385,
+        800
+      ]
+    ],
+    "contact": [
+      0.72,
+      0.87,
+      1.03
+    ],
+    "multiplier": [
+      1.05,
+      1.22
+    ],
+    "gate": "Rank first by violation count at 45 C, then by pump work. Compare the selected parallel channels using an exact exponential step. A 5 K temperature spread also constitutes a violation. Count training simulations including rejected candidates."
+  },
+  "claims": "Report separate costs and sensitivity. No physical validation, investigator blinding or expected field incidence."
+}
