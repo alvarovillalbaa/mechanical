@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mechanical · Field studies</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#142d32;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1180px,92%);margin:0 auto 5rem}header{padding:42px 0 25px;border-top:6px solid #142d32}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(38px,6vw,78px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:19px 0}
+h2{font-size:22px;line-height:1.23;letter-spacing:-.025em}h3{font-size:16px}
+.intro{max-width:760px;font-size:18px}small,.tag,summary,label,.count,button{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+.top,.filters,nav,.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+a{color:#185367;text-underline-offset:.2em}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #286bcf;outline-offset:3px}
+nav{justify-content:flex-start;gap:6px}button,input{padding:11px 14px;border:1px solid #aeb8b6;border-radius:4px;background:transparent;color:inherit}
+input{max-width:100%;font-size:16px}button,summary{cursor:pointer}button[aria-pressed=true]{background:#142d32;border-color:#142d32;color:white}
+.filters{padding:18px 0;border-block:1px solid #b9c3c0}label{display:flex;align-items:center;gap:8px;max-width:100%}
+.count{display:block;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px;align-items:start}
+article{--ink:#35566a;background:white;padding:22px;border:1px solid #dedfd9;border-top:4px solid var(--ink);border-radius:4px;overflow-wrap:anywhere}
+article[data-field=energy]{--ink:#94600d}article[data-field=mechanical]{--ink:#973c28}article[data-field=aerospace]{--ink:#006961}
+.tag{color:var(--ink);display:block;margin-bottom:12px}.num{font:500 36px/1.1 Georgia,serif;color:var(--ink);margin:22px 0 4px;letter-spacing:-.025em}
+.unit{display:block;color:#546465;font-size:14px;margin-bottom:14px}article p{font-size:15px}details{margin-top:16px;border-top:1px solid #e3e5e3;padding:14px 0 0}
+details p{margin:10px 0}summary{color:var(--ink)}.foot{justify-content:flex-start;font-size:14px;margin-top:18px}footer{margin-top:36px;border-top:1px solid #bcc6c2;padding-top:20px;font-size:14px}
+.chart{margin:22px 0 10px;padding:20px 22px;background:#e6eeea;border-radius:5px}.chart p{font-size:14px;margin-top:6px}
+.row{display:grid;grid-template-columns:minmax(100px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:9px 0}
+.track{background:#ceded9;height:12px}.bar{height:100%;background:#167368}.row b{text-align:right;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}@media(max-width:540px){article{padding:18px}.row{grid-template-columns:105px 1fr 46px}input{min-width:0;width:100%}header{padding-top:24px}}
+@media print{.filters,.count{display:none}article{break-inside:avoid}.grid{display:block}}
+</style><main><header>
+<div class="top"><small>Research / Field studies</small><small>01 &nbsp;·&nbsp; 14 Dec 2026</small></div>
+<h1>Mechanical</h1><p class="intro">Road coverage changed the suspension choice. Adding tyre variants left the choice unchanged on this grid. Independent calculations retained that ordering and exposed the cost of more cooling flow.</p>
+<section class="chart"><h3>Worst suspension score over 48 independent challenges</h3>
+<div class="row"><span>Three road inputs</span><div class="track"><div class="bar" style="width:95.280%"></div></div><b>2.382</b></div>
+<div class="row"><span>Fixed reference</span><div class="track"><div class="bar" style="width:82.640%"></div></div><b>2.066</b></div>
+<div class="row"><span>Eight road inputs</span><div class="track"><div class="bar" style="width:75.240%"></div></div><b>1.881</b></div>
+<p>Lower scores favor the ride and road-holding trade-off. The independent solver uses the same physical assumptions.</p></section>
+</header><div class="filters"><nav aria-label="Filter records">
+<button id="expand" aria-pressed="false">Show limits</button></nav><label>Find <input type="search" placeholder="Topic or study ID"></label></div><span class="count" aria-live="polite"></span><section class="grid">
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-01</span><h2>Tyre identification</h2>
+<div class="num">24 → 1</div><span class="unit">retained force laws out of 75</span>
+<p>Six extra readings narrowed the model set while alternative-law error grew from 396.46 to 475.66 N. Four public example files contained only zero rows. The benchmark therefore used generated forces.</p><details><summary>Limits and next test</summary>
+<p>Coefficient uncertainty does not cover an incorrect force law. No measured tyre fit was possible.</p><p><strong>Next test</strong> &nbsp;Collect force, slip and load together and score alternative models before choosing manoeuvres.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/tyre-mechanics/blob/50a812aa5dfb9e4be707c1e97b99d98262c7936f/studies/ME-01/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/tyre-mechanics/blob/50a812aa5dfb9e4be707c1e97b99d98262c7936f/studies/ME-01/reference/README.md">Reference</a>
+<a href="https://github.com/alvarovillalbaa/tyre-mechanics/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-02</span><h2>Passive suspension</h2>
+<div class="num">22.06%</div><span class="unit">lower worst score on 60 extra challenges</span>
+<p>The original optimization lost to the fixed reference. A denser road grid changed damping from 1,100 to 2,600 N·s/m at 28 kN/m. Expanding one tyre assumption to 24 models left both choices unchanged.</p><details><summary>Limits and next test</summary>
+<p>The chosen damper sits at the grid edge. A second calculation over 48 conditions supports the direction only within this model.</p><p><strong>Next test</strong> &nbsp;Equalize computational budgets and test measured roads with a transient tyre formulation.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/suspension-dynamics/blob/19c0d6da7839dd9fc0e5771ae09bf36d10578430/studies/ME-02/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/suspension-dynamics/blob/19c0d6da7839dd9fc0e5771ae09bf36d10578430/studies/ME-02/followup/README.md">Followup</a>
+<a href="https://github.com/alvarovillalbaa/suspension-dynamics/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-03</span><h2>Aerodynamics and chassis</h2>
+<div class="num">0.048 mm</div><span class="unit">dynamic response error</span>
+<p>A 45 ms lag cut mean absolute peak axle response error from 0.227 mm. Improved prediction did not change the setup selection.</p><details><summary>Limits and next test</summary>
+<p>Synthetic heave and pitch response without a calibrated racing vehicle or full aerodynamic model.</p><p><strong>Next test</strong> &nbsp;Measure phase across ride height and frequency and test whether setup rankings change.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/aero-chassis/blob/a4f310202b10759f7e0fc255e585374393ca1d3c/studies/ME-03/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/aero-chassis/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-04</span><h2>Cooling and pump work</h2>
+<div class="num">16 → 5</div><span class="unit">thermal violations in 16 cases</span>
+<p>Higher selected flow reduced violations but multiplied modeled pump work by 27. The separate 36-case evaluation still found eight violations.</p><details><summary>Limits and next test</summary>
+<p>A two-branch model with assumed heat and contact. Geometry choices require pressure and temperature measurements.</p><p><strong>Next test</strong> &nbsp;Compare variable flow against the fixed setting at equal temperature compliance.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/vehicle-thermal-systems/blob/f2ec3bb776c7f7e508fce8e2e742621dee86c1e0/studies/ME-04/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/vehicle-thermal-systems/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-05</span><h2>Lightweight components</h2>
+<div class="num">17 mm</div><span class="unit">width selected by both methods</span>
+<p>Preserving load phase and using independent peaks selected the same width at fixed area. The experiment found no geometry advantage for the richer history.</p><details><summary>Limits and next test</summary>
+<p>A cantilever and assumed damage law cannot establish component life.</p><p><strong>Next test</strong> &nbsp;Use measured joint loads, material fatigue scatter and an independent mesh.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/lightweight-structures/blob/9998c57a152df667d08a83523405eb78f0a73a0e/studies/ME-05/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/lightweight-structures/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-06</span><h2>Braking and regeneration</h2>
+<div class="num">20 / 48</div><span class="unit">full blending cases meeting demand</span>
+<p>Friction alone met 30 requests. Neither blend sustained full service in any of 16 dropout cases. Full blending recovered 57.23 versus 35.61 kJ with reserve limiting on 20 jointly successful cases.</p><details><summary>Limits and next test</summary>
+<p>Equal-speed prescribed events omit full vehicle stability, wear and road validation.</p><p><strong>Next test</strong> &nbsp;Include measured actuator delay and maintain equal deceleration before ranking recovery.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/regenerative-braking/blob/762662ba4a4917617d4047c58c343a89f6b8f302/studies/ME-06/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/regenerative-braking/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-07</span><h2>Rotating machinery</h2>
+<div class="num">12 / 24</div><span class="unit">cases with critical speed in band</span>
+<p>Both search rules chose the same support. Worst displacement grew from 30.36 to 61.88 µm under held-out conditions despite minimizing response.</p><details><summary>Limits and next test</summary>
+<p>Single-mode displacement cannot resolve bearing alignment, losses or service life.</p><p><strong>Next test</strong> &nbsp;Constrain critical-speed separation and test flexible supports on independent vibration data.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/rotating-machinery/blob/5e72de5cdf178d2fb563bdbb6b3a75e5c8d7ec78/studies/ME-07/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/rotating-machinery/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-08</span><h2>Hybrid powertrains</h2>
+<div class="num">3.69%</div><span class="unit">modeled highway fuel saving with regeneration</span>
+<p>On EPA schedules both selection rules picked 30 kW and tied at equal final battery energy. The fuel difference came from regeneration. The earlier synthetic cycles selected 40 kW.</p><details><summary>Limits and next test</summary>
+<p>Public speed traces drive an assumed vehicle with offline scheduling. The mild and severe screens have different demands.</p><p><strong>Next test</strong> &nbsp;Evaluate a causal controller and measured efficiency maps with identical terminal charge.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/hybrid-powertrains/blob/5f9f14a37180b069bf7a3f8d7de3173c178b8f14/studies/ME-08/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/hybrid-powertrains/blob/5f9f14a37180b069bf7a3f8d7de3173c178b8f14/studies/ME-08/cycles/README.md">Cycles</a>
+<a href="https://github.com/alvarovillalbaa/hybrid-powertrains/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-09</span><h2>Energy-absorbing structures</h2>
+<div class="num">118.69 kN</div><span class="unit">worst peak within modeled stroke</span>
+<p>Staging lowered the peak from 126.67 kN but exhausted stroke in 16 of 54 cases versus 15 for the uniform reference. That trade prevents a safety inference.</p><details><summary>Limits and next test</summary>
+<p>Collapse order is imposed and post-stroke response is absent. No occupant or intrusion prediction.</p><p><strong>Next test</strong> &nbsp;Compare a measured force-displacement trace and model residual work after stroke exhaustion.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/crashworthiness/blob/52cca2745717f13322464f9978bdfde0e57daf96/studies/ME-09/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/crashworthiness/pull/1">PR</a>
+</div></article>
+<article data-field="mechanical">
+<span class="tag">mechanical &nbsp;/&nbsp; ME-10</span><h2>Combustion thermodynamics</h2>
+<div class="num">2 / 9</div><span class="unit">variable-property violations at 11 to 1</span>
+<p>The 10 to 1 reference had zero violations. The higher ideal efficiency of the 11 to 1 choice includes infeasible cases.</p><details><summary>Limits and next test</summary>
+<p>An ideal air-standard cycle omits chemistry, knock, gas exchange and wall losses.</p><p><strong>Next test</strong> &nbsp;Check the heat-capacity law against reference gas data before adding reaction kinetics.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/combustion-thermodynamics/blob/7a0a03211f978028e095eadc2f41c4e43b2765d1/studies/ME-10/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/combustion-thermodynamics/pull/1">PR</a>
+</div></article>
+</section><footer>Model comparisons and evidence reviews • No physical qualification. Study links open the reviewed revisions. Private links require GitHub access.</footer></main>
+<script>
+const search=document.querySelector('input'), buttons=[...document.querySelectorAll('button[data-show]')];
+const cards=[...document.querySelectorAll('article')];
+let chosen='all';
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/);
+  for(const card of cards){
+    card.hidden=(chosen!=='all' && card.dataset.field!==chosen)
+      || !words.every(term=>card.textContent.toLowerCase().includes(term));
+  }
+  for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.show===chosen));
+  const shown=cards.filter(c=>!c.hidden).length;
+  document.querySelector('.count').textContent=shown ? shown+' of '+cards.length+' records' : 'No matches. Clear the search or change fields.';
+}
+for(const button of buttons)button.addEventListener('click',()=>{chosen=button.dataset.show;filter()});
+search.addEventListener('input',filter);
+const more=document.querySelector('#expand');
+more.addEventListener('click',()=>{
+  const open=more.getAttribute('aria-pressed')!=='true';
+  document.querySelectorAll('details').forEach(d=>d.open=open);
+  more.setAttribute('aria-pressed',String(open));
+  more.textContent=open?'Collapse all':'Show limits';
+});
+filter();
+</script></html>
