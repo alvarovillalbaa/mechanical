@@ -2,7 +2,7 @@
 
 **When does uncertainty change the preferred car design?** Road coverage changed the suspension choice. Adding tyre variants left the choice unchanged on this grid. Independent calculations retained that ordering and exposed the cost of more cooling flow.
 
-[Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
+[Research questions](docs/research/suspension-choices/README.md) · [References](REFERENCES.md) · [Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
 
 Open the HTML file locally for filtering and comparisons. The catalogue works offline. Linked reports on GitHub point to the reviewed commits.
 
